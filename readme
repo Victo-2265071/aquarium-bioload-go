@@ -2,4 +2,4 @@ Le JSON "data/poisson.json" à été généré par notre ami GPT. Les données q
 
 POUR LANCER LE PROGRAMME : PS C:\chemin-dacces\aquarium-bioload> go run .
 
-** Go doit être installé sur l'ordinateur, la méthode que j'ai utilisé pour installé go est dans le document d'analyse
+** Go doit être installé sur l'ordinateur, la méthode que j'ai utilisé pour installer go est dans le document d'analyse
