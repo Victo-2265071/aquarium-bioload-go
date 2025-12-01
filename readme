@@ -1,0 +1,9 @@
+Le JSON "data/poisson.json" à été généré par notre ami GPT. Les données qui s'y trouvent peuvent être inexactes.
+
+Les icons pour les Printf ont été demandés à GPT. Ces icons sont un bordel à utiliser, la console est clairement pas faite pour.
+L'espacement avant et après les icons est inconstant. Il faut ajouter des espaces avant et après de façon un peu aléatoire.
+Désolé si l'affichage sur mac n'est pas aussi propre que sur mon pc. Il m'est impossible de tester
+
+POUR LANCER LE PROGRAMME : PS C:\chemin-dacces\aquarium-bioload> go run .
+
+** Go doit être installé sur l'ordinateur

@@ -1,0 +1,242 @@
+[
+  {
+    "nom": "Poisson rouge",
+    "volume_min": 50,
+    "charge_bio": 30,
+    "temperament": "calme",
+    "gregarite": 1,
+    "temp_min": 18,
+    "temp_max": 21,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Guppy",
+    "volume_min": 10,
+    "charge_bio": 5,
+    "temperament": "calme",
+    "gregarite": 3,
+    "temp_min": 22,
+    "temp_max": 28,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Betta splendens",
+    "volume_min": 20,
+    "charge_bio": 10,
+    "temperament": "agressif",
+    "gregarite": 1,
+    "temp_min": 24,
+    "temp_max": 30,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Corydoras",
+    "volume_min": 15,
+    "charge_bio": 8,
+    "temperament": "calme",
+    "gregarite": 5,
+    "temp_min": 22,
+    "temp_max": 26,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Molly",
+    "volume_min": 25,
+    "charge_bio": 12,
+    "temperament": "calme",
+    "gregarite": 2,
+    "temp_min": 20,
+    "temp_max": 28,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Barbus tigre",
+    "volume_min": 40,
+    "charge_bio": 20,
+    "temperament": "agressif",
+    "gregarite": 6,
+    "temp_min": 22,
+    "temp_max": 28,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Tetra néon",
+    "volume_min": 15,
+    "charge_bio": 6,
+    "temperament": "calme",
+    "gregarite": 8,
+    "temp_min": 22,
+    "temp_max": 26,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Discus",
+    "volume_min": 100,
+    "charge_bio": 40,
+    "temperament": "calme",
+    "gregarite": 5,
+    "temp_min": 28,
+    "temp_max": 31,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Platy",
+    "volume_min": 15,
+    "charge_bio": 7,
+    "temperament": "calme",
+    "gregarite": 3,
+    "temp_min": 20,
+    "temp_max": 26,
+    "salinite": "saumâtre"
+  },
+  {
+    "nom": "Scalaires",
+    "volume_min": 80,
+    "charge_bio": 25,
+    "temperament": "territorial",
+    "gregarite": 4,
+    "temp_min": 24,
+    "temp_max": 30,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Ramirezi",
+    "volume_min": 40,
+    "charge_bio": 10,
+    "temperament": "calme",
+    "gregarite": 2,
+    "temp_min": 25,
+    "temp_max": 30,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Danio rerio",
+    "volume_min": 10,
+    "charge_bio": 5,
+    "temperament": "actif",
+    "gregarite": 5,
+    "temp_min": 20,
+    "temp_max": 26,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Gourami perlé",
+    "volume_min": 60,
+    "charge_bio": 15,
+    "temperament": "calme",
+    "gregarite": 2,
+    "temp_min": 24,
+    "temp_max": 30,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Cardinalis",
+    "volume_min": 15,
+    "charge_bio": 6,
+    "temperament": "calme",
+    "gregarite": 10,
+    "temp_min": 24,
+    "temp_max": 28,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Arowana asiatique",
+    "volume_min": 300,
+    "charge_bio": 100,
+    "temperament": "prédateur",
+    "gregarite": 1,
+    "temp_min": 26,
+    "temp_max": 30,
+    "salinite": "douce"
+  },
+  {
+    "nom": "Poisson-archer",
+    "volume_min": 100,
+    "charge_bio": 30,
+    "temperament": "prédateur",
+    "gregarite": 3,
+    "temp_min": 25,
+    "temp_max": 30,
+    "salinite": "saumâtre"
+  },
+  {
+    "nom": "Poisson-ballon nain",
+    "volume_min": 30,
+    "charge_bio": 15,
+    "temperament": "curieux",
+    "gregarite": 1,
+    "temp_min": 24,
+    "temp_max": 28,
+    "salinite": "saumâtre"
+  },
+  {
+    "nom": "Clown ocellaris",
+    "volume_min": 80,
+    "charge_bio": 25,
+    "temperament": "territorial",
+    "gregarite": 2,
+    "temp_min": 25,
+    "temp_max": 28,
+    "salinite": "saline"
+  },
+  {
+    "nom": "Chirurgien bleu",
+    "volume_min": 200,
+    "charge_bio": 80,
+    "temperament": "actif",
+    "gregarite": 3,
+    "temp_min": 24,
+    "temp_max": 28,
+    "salinite": "saline"
+  },
+  {
+    "nom": "Gobiodon okinawae",
+    "volume_min": 40,
+    "charge_bio": 10,
+    "temperament": "calme",
+    "gregarite": 2,
+    "temp_min": 24,
+    "temp_max": 28,
+    "salinite": "saline"
+  },
+  {
+    "nom": "Mandarin vert",
+    "volume_min": 120,
+    "charge_bio": 35,
+    "temperament": "calme",
+    "gregarite": 1,
+    "temp_min": 24,
+    "temp_max": 28,
+    "salinite": "saline"
+  },
+  {
+    "nom": "Poisson papillon",
+    "volume_min": 150,
+    "charge_bio": 40,
+    "temperament": "calme",
+    "gregarite": 2,
+    "temp_min": 24,
+    "temp_max": 28,
+    "salinite": "saline"
+  },
+  {
+    "nom": "Poisson ange empereur",
+    "volume_min": 300,
+    "charge_bio": 100,
+    "temperament": "territorial",
+    "gregarite": 1,
+    "temp_min": 25,
+    "temp_max": 28,
+    "salinite": "saline"
+  },
+  {
+    "nom": "Poisson scie nain",
+    "volume_min": 400,
+    "charge_bio": 120,
+    "temperament": "prédateur",
+    "gregarite": 1,
+    "temp_min": 26,
+    "temp_max": 30,
+    "salinite": "saumâtre"
+  }
+]

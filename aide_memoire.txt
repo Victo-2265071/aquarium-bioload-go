@@ -1,0 +1,81 @@
+**********************************************************************************************************
+
+Ce document ne sert pas au prototype, seulement à m'aider lors de la programmation, ne pas en tenir compte
+
+**********************************************************************************************************
+
+// Déclaration explicite
+        var a int = 10
+
+// Déclaration non-typé
+        var b = 10
+
+// Raccourci : déclaration et assignation (ne fonctionne que dans des fonctoins)
+        c := 10
+
+// Plusieurs variables (nice)
+        var x, y, z int = 1, 2, 3
+
+// Constantes
+        const Pi = 3.14159
+        const Greeting = "Salut!"
+
+// Types de base :
+        int, int8, int16, int32, int64	Entiers signés 
+        uint, uint8                 	Entiers non signés
+        float32, float64	        Décimaux                    (Pas de double)
+        bool	                        Booléen
+        string	                        Chaîne UTF-8
+
+// Tableau (taille fixe)
+        var arr [3]int = [3]int{1, 2, 3}
+
+// Slice (taille dynamique)
+        slice := []int{1, 2, 3, 4}
+        slice = append(slice, 5)
+
+// Go n'utilise pas de parenthèses pour ses if (J'aime pas ces langages-là, c'est illisible)
+        if x > 10 {
+            fmt.Println("Grand nombre")
+        } else if x == 10 {
+            fmt.Println("Juste 10")
+        } else {
+            fmt.Println("Petit nombre")
+        }
+
+// Go n’a qu’une seule boucle : for.
+// Classique
+        for i := 0; i < 10; i++ {
+            fmt.Println(i)
+        }
+
+// Equivalent de while
+        for x < 100 {
+            x++
+        }
+
+// Boucle infinie
+        for {
+            // break ou return pour sortir
+        }
+
+// Étrangetée de Go, les fontions retournent presque toujours une réponse et une erreur :
+        func div(a, b float64) (float64, error) {
+            if b == 0 {
+                return 0, errors.New("division par zéro")
+            }
+            return a / b, nil
+        }
+
+// Il n'existe pas de classe en Go, mais on peut appeler des structs dans des fonctions :
+        type Animal struct {
+            Nom  string
+            Age  int
+        }
+
+        func (a *Animal) Vieillir() {
+            a.Age++
+        }
+
+// Écrire Go avant l'appel d'une fonction la lance en goroutine (asynchrone/multithreaded)
+        go fmt.Println("En parallèle")
